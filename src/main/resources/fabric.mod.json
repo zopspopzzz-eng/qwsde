@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "csduel",
+  "version": "0.1.0",
+  "name": "CsDuel",
+  "description": "Kill a mob only by beating it in a 1v1 shooter duel.",
+  "environment": "*",
+  "entrypoints": { "main": ["csduel.CsDuel"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
